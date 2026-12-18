@@ -1,0 +1,6 @@
+{
+  "name": "Active Inclusive and Therapy Services",
+  "description": "Discover Active Inclusive and Therapy Services in Kado, Jahi, Abuja. Compassionate physical therapy, mobility support, and rehabilitation services focused on helping you move better and live fully.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
